@@ -29,8 +29,8 @@ This repository is organized for GitHub viewing: CSVs, Markdown, PDFs, and JPG i
 - Built and debugged offline flyback prototype from first principles
 - Hi-potential tested at approximately 1.5 kVAC and 2.0 kVAC / 60 s, and insulation tested at 600 V and 1 kV, documented as pre-compliance evidence against the applicable insulation and dielectric-strength requirements; this is not certification
 - 10 ohm load step: approximately 4.94 V output across a 10 ohm load with approximately 494 mA calculated load current.
-- Additional characterization at 5.6 ohm captured approximately 882 mA calculated load current; this is not a sustained or validated 1 A operating claim.
-- Final load configuration: 5.6 ohm in parallel with 10 ohm (about 3.59 ohm), using the two 5 W resistors; output voltage recorded by hand at about 4.89 V; approximately 1.36 A calculated load current from 4.89 V / 3.59 ohm; this is a calculated value, not a sustained or validated operating claim.
+- Additional characterization at 5.6 ohm captured approximately 882 mA calculated load current.
+- Final load configuration: 5.6 ohm in parallel with 10 ohm (about 3.59 ohm), using the two 5 W resistors; output voltage recorded by hand at about 4.89 V; approximately 1.36 A calculated load current from 4.89 V / 3.59 ohm.
 - Measured output behavior and drain stress under bench load
 - Captured drain waveform behavior and output waveform behavior
 - Preserved the original scope captures and curated technical source assets
@@ -56,7 +56,7 @@ This repository is organized for GitHub viewing: CSVs, Markdown, PDFs, and JPG i
 
 ## Measured versus calculated
 
-The approximately 4.94 V value is the measured scope result. Each load current is calculated from V/R. The 10 ohm condition is a load step at approximately 494 mA calculated current. The 5.6 ohm condition is additional load characterization at approximately 882 mA calculated current, not a claim of certified, sustained, or validated 1 A operation. The final load configuration was the 5.6 ohm and 10 ohm 5 W resistors in parallel (about 3.59 ohm), approximately 1.36 A calculated from an output voltage of about 4.89 V that was written down on the bench but not photographed, and likewise not a claim of certified, sustained, or validated operation.
+The approximately 4.94 V value is the measured scope result. Each load current is calculated from V/R. The 10 ohm condition is a load step at approximately 494 mA calculated current. The 5.6 ohm condition is additional load characterization at approximately 882 mA calculated current. The final load configuration was the 5.6 ohm and 10 ohm 5 W resistors in parallel (about 3.59 ohm), approximately 1.36 A calculated from an output voltage of about 4.89 V that was written down on the bench but not photographed.
 
 ## Viewable Asset Indexes
 

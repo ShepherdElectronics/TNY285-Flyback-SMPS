@@ -27,7 +27,7 @@ Transformer (measured, assembled; characterized with a DE-5000 LCR meter)
 
 - Saturation: **16% of Bmax at 5W**, estimated 48W limit
 
-- Lm: **2.476 mH** (design target 2.56 mH, about 3.3% low)
+- Lm: **2.476 mH** (design value 2.557 mH +/-10%; 3.2% low)
 
 - Ls: **26.64 µH**
 

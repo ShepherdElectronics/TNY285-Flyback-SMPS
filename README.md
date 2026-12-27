@@ -24,7 +24,7 @@ This repository is organized for GitHub viewing: CSVs, Markdown, PDFs, and JPG i
 
 - Designed and hand-wound a prototype RM10/I flyback transformer
 - Characterized the transformer with a DE-5000 LCR meter (inductance, leakage inductance, and winding resistance)
-- Measured primary magnetizing inductance of 2.476 mH, about 3.3% below the 2.56 mH design target
+- Measured primary magnetizing inductance of 2.476 mH, within 3.2% of the 2.557 mH design value (design tolerance +/-10%)
 - Designed and fabricated a four-layer power-stage PCB; assembly and bring-up in progress
 - Custom transformer calculated and designed programmatically with internally developed software
 - Built and debugged offline flyback prototype from first principles
@@ -45,7 +45,7 @@ This repository is organized for GitHub viewing: CSVs, Markdown, PDFs, and JPG i
 | Bulk bus | about 170 VDC |
 | Controller | Power Integrations TNY285PG |
 | Transformer | Prototype custom hand-wound RM10/I |
-| Primary magnetizing inductance | 2.476 mH measured at 100 kHz; 2.56 mH design target (about 3.3% low) |
+| Primary magnetizing inductance | 2.476 mH measured at 100 kHz; 2.557 mH +/-10% design value (3.2% low) |
 | PCB | Four-layer power-stage PCB designed and fabricated; assembly and bring-up in progress |
 | 10 ohm load step | 10 ohm |
 | Bench output at 10 ohm | about 4.94 V |

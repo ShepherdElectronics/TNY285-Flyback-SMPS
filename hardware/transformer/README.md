@@ -6,7 +6,7 @@ This folder contains only this README. Construction records, calculations, measu
 
 ## Characterization
 
-The transformer was characterized with a DE-5000 LCR meter (inductance, leakage inductance, and winding resistance measurements).
+The transformer was characterized with a DE-5000 LCR meter (inductance, leakage inductance, and winding resistance measurements). The measured primary magnetizing inductance was 2.476 mH at 100 kHz, about 3.3% below the 2.56 mH design target.
 
 ## Pre-compliance evidence
 
